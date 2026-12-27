@@ -142,8 +142,8 @@ best_model.export(format="onnx", opset=17)
 ## Author & Citation
 
 **Chintala Teja Manikanta**  
-Department of Computer Science and Engineering  
-Amrita Vishwa Vidyapeetham, Chennai, India  
+
+ 
 Email: `chintala.tejamanikanta@gmail.com`
 
 > *Drone Detection in Airport Environments Using YOLOv8: A Synthetic Data Approach with Confidence Threshold Calibration*
